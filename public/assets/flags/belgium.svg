@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="belgium" clip-path="url(#clip0_0_1152)">
+<path id="Vector" d="M53.913 2.48797C49.5797 0.880156 44.8928 0 40 0C35.1072 0 30.4203 0.880156 26.087 2.48797L22.6087 40L26.087 77.512C30.4203 79.12 35.1072 80 40 80C44.8928 80 49.5797 79.12 53.913 77.512L57.3912 40L53.913 2.48797Z" fill="#FFDA44"/>
+<path id="Vector_2" d="M80 40C80 22.8016 69.145 8.13969 53.913 2.48812V77.5123C69.145 71.8603 80 57.1987 80 40V40Z" fill="#D80027"/>
+<path id="Vector_3" d="M0 40C0 57.1987 10.855 71.8603 26.087 77.5122V2.48812C10.855 8.13969 0 22.8016 0 40V40Z" fill="black"/>
+</g>
+<defs>
+<clipPath id="clip0_0_1152">
+<rect width="80" height="80" fill="white"/>
+</clipPath>
+</defs>
+</svg>

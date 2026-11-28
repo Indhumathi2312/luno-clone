@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --font-instrument-serif: "Instrument Serif";
+  --font-inter-tight: "Inter Tight";
+  --font-ibm-plex-condensed: "IBM Plex Sans Condensed";
+  --font-source-code-pro: "Source Code Pro";
+  --font-plus-jakarta: "Plus Jakarta Sans";
+  --font-inter: "Inter";
+}
+
+@theme inline {
+  --font-serif-display: var(--font-instrument-serif), Georgia, serif;
+  --font-inter-tight: var(--font-inter-tight), system-ui, sans-serif;
+  --font-condensed: var(--font-ibm-plex-condensed), sans-serif;
+  --font-code: var(--font-source-code-pro), monospace;
+  --font-jakarta: var(--font-plus-jakarta), sans-serif;
+  --font-inter: var(--font-inter), sans-serif;
+  --font-helvetica: "Helvetica Neue", Helvetica, Arial, var(--font-inter-tight), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #060115;
+  font-family: var(--font-inter-tight), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
