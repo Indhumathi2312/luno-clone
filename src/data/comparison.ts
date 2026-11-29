@@ -28,7 +28,7 @@ export const comparisonData = {
   metric: {
     value: "1.8%",
     caption: "Based on aggregated user data over the last 12 months.",
-    panelBgSrc: "/assets/features/panel-bg.svg",
+    panelBgSrc: "/assets/features/panel-photo.jpg",
   },
   transactionsTitle: "Latest Transactions",
   transactions: [

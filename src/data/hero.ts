@@ -32,6 +32,7 @@ export const heroData = {
     { id: "avatar-5", src: "/assets/avatars/avatar-5.png", alt: "Luno member 5", leftPx: 92 },
   ] satisfies AvatarItem[],
   phoneAssets: {
+    phoneScreenSrc: "/assets/hero/phone-screen.jpg",
     strokeBodySrc: "/assets/phone/stroke-body.svg",
     lens1Src: "/assets/phone/lens-1.svg",
     lensSrc: "/assets/phone/lens.png",

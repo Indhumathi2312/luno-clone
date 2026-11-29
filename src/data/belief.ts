@@ -7,6 +7,8 @@ export interface CornerBlock {
   id: string;
   positionClass: string;
   heightClass: string;
+  imageSrc: string;
+  imageAlt: string;
 }
 
 export const beliefData = {
@@ -30,21 +32,29 @@ export const beliefData = {
       id: "top-left",
       positionClass: "left-0 top-0",
       heightClass: "h-[226px]",
+      imageSrc: "/assets/belief/belief-1.jpg",
+      imageAlt: "Professional managing finances in a sunlit studio",
     },
     {
       id: "top-right",
       positionClass: "right-0 top-0",
       heightClass: "h-[222px]",
+      imageSrc: "/assets/belief/belief-2.jpg",
+      imageAlt: "Modern glass and concrete financial architecture",
     },
     {
       id: "bottom-left",
       positionClass: "left-[75px] top-[866px]",
       heightClass: "h-[226px]",
+      imageSrc: "/assets/belief/belief-3.jpg",
+      imageAlt: "Hands holding matte forest-green payment card",
     },
     {
       id: "bottom-right",
       positionClass: "right-[75px] top-[866px]",
       heightClass: "h-[226px]",
+      imageSrc: "/assets/belief/belief-4.jpg",
+      imageAlt: "Business founders collaborating over financial insights",
     },
   ] satisfies CornerBlock[],
 };

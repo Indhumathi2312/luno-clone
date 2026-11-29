@@ -12,13 +12,13 @@ export function Navbar() {
 
   return (
     <header
-      className="sticky top-0 z-50 w-full bg-white border-b border-[rgba(255,255,255,0.1)]"
+      className="sticky top-0 z-50 w-full border-b border-neutral-100/80 bg-white"
       data-node-id="0:341"
     >
-      <div className="mx-auto flex h-[72px] w-full max-w-[1440px] items-center justify-between px-[24px] py-[16px]">
+      <div className="mx-auto flex h-[72px] w-full max-w-[1440px] items-center justify-between gap-2 px-4 py-[16px] sm:px-[24px]">
         <Link
           href={navigationData.brand.href}
-          className="flex shrink-0 items-center gap-[6px] md:w-[226px]"
+          className="flex shrink-0 items-center gap-[6px] lg:w-[226px]"
           data-node-id="0:344"
         >
           <span
@@ -52,7 +52,7 @@ export function Navbar() {
               className="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0px_0px_0px_0.688px_rgba(0,0,0,0.2),inset_0px_2.063px_2.063px_0px_rgba(255,255,255,0.1),inset_0px_-2.063px_2.063px_0px_rgba(0,0,0,0.1)]"
             />
           </span>
-          <span className="font-helvetica text-[24px] font-medium leading-[1.4] tracking-[-1px] text-[#060115]">
+          <span className="font-helvetica text-[22px] font-medium leading-[1.4] tracking-[-1px] text-[#060115] sm:text-[24px]">
             {navigationData.brand.name}
           </span>
         </Link>
@@ -75,14 +75,14 @@ export function Navbar() {
           ))}
         </nav>
 
-        <div className="flex h-[40px] shrink-0 items-center gap-[12px]">
+        <div className="flex h-[40px] shrink-0 items-center gap-2 sm:gap-[12px]">
           <div className="relative">
             <button
               type="button"
               onClick={() => setLangMenuOpen((prev) => !prev)}
               aria-expanded={langMenuOpen}
               aria-label="Select language"
-              className="flex items-center justify-center gap-[8px] rounded-[12px] px-[10px] py-[4px] transition-colors hover:bg-neutral-100"
+              className="flex h-[36px] items-center justify-center gap-[6px] rounded-[12px] px-2 py-1 transition-colors hover:bg-neutral-100 sm:h-auto sm:gap-[8px] sm:px-[10px] sm:py-[4px]"
             >
               <Image
                 src={selectedLang.flagSrc}
@@ -90,9 +90,9 @@ export function Navbar() {
                 width={20}
                 height={20}
                 unoptimized
-                className="size-[20px] shrink-0 rounded-full object-cover"
+                className="size-[18px] shrink-0 rounded-full object-cover sm:size-[20px]"
               />
-              <span className="font-helvetica text-[16px] font-medium leading-[1.4] text-[#060115]">
+              <span className="font-helvetica text-[14px] font-medium leading-[1.4] text-[#060115] sm:text-[16px]">
                 {selectedLang.code}
               </span>
             </button>
@@ -130,7 +130,7 @@ export function Navbar() {
 
           <Link
             href={navigationData.cta.href}
-            className="flex h-[40px] items-center justify-center gap-[8px] rounded-[100px] bg-[#152023] py-[12px] pl-[16px] pr-[12px] transition-opacity hover:opacity-90"
+            className="hidden h-[40px] items-center justify-center gap-[8px] rounded-[100px] bg-[#152023] py-[12px] pl-[16px] pr-[12px] transition-opacity hover:opacity-90 sm:flex"
             data-node-id="0:365"
           >
             <span className="font-inter-tight text-[16px] leading-[1.6] text-[#9fe870] whitespace-nowrap">
@@ -153,17 +153,28 @@ export function Navbar() {
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-expanded={mobileMenuOpen}
             aria-label="Toggle navigation menu"
-            className="flex size-9 items-center justify-center rounded-lg border border-neutral-200 text-[#060115] lg:hidden"
+            className="flex size-9 shrink-0 items-center justify-center rounded-lg border border-neutral-200 text-[#060115] lg:hidden"
           >
             <span className="sr-only">Menu</span>
-            <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
-              <path
-                d="M1 1.5H17M1 7H17M1 12.5H17"
-                stroke="currentColor"
-                strokeWidth="1.75"
-                strokeLinecap="round"
-              />
-            </svg>
+            {mobileMenuOpen ? (
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path
+                  d="M2 2L14 14M14 2L2 14"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                />
+              </svg>
+            ) : (
+              <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+                <path
+                  d="M1 1.5H17M1 7H17M1 12.5H17"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                />
+              </svg>
+            )}
           </button>
         </div>
       </div>
@@ -171,7 +182,7 @@ export function Navbar() {
       {mobileMenuOpen && (
         <nav
           aria-label="Mobile navigation"
-          className="border-t border-neutral-100 bg-white px-6 py-4 lg:hidden"
+          className="border-t border-neutral-100 bg-white px-4 py-4 shadow-md sm:px-6 lg:hidden"
         >
           <div className="flex flex-col gap-3">
             {navigationData.links.map((link) => (
@@ -179,11 +190,31 @@ export function Navbar() {
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="py-1 font-inter-tight text-[16px] text-[#060115]"
+                className="rounded-lg px-2 py-1.5 font-inter-tight text-[16px] text-[#060115] transition-colors hover:bg-neutral-50"
               >
                 {link.label}
               </Link>
             ))}
+
+            <Link
+              href={navigationData.cta.href}
+              onClick={() => setMobileMenuOpen(false)}
+              className="mt-2 flex h-[44px] w-full items-center justify-center gap-[8px] rounded-[100px] bg-[#152023] px-[16px] sm:hidden"
+            >
+              <span className="font-inter-tight text-[16px] font-medium text-[#9fe870]">
+                {navigationData.cta.label}
+              </span>
+              <span className="flex size-[16px] shrink-0 items-center justify-center -rotate-90">
+                <Image
+                  src={navigationData.cta.iconSrc}
+                  alt=""
+                  width={16}
+                  height={16}
+                  unoptimized
+                  className="size-[16px]"
+                />
+              </span>
+            </Link>
           </div>
         </nav>
       )}

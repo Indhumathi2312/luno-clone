@@ -72,7 +72,7 @@ export function Footer() {
             />
             <button
               type="submit"
-              className="flex h-[48px] w-[132px] shrink-0 items-center justify-center rounded-[1000px] bg-[#152023] py-[16px] pl-[16px] pr-[8px] font-inter-tight text-[16px] font-medium leading-[1.5] text-[#9fe870] transition-opacity hover:opacity-90"
+              className="flex h-[44px] w-[108px] shrink-0 items-center justify-center rounded-[1000px] bg-[#152023] px-3 py-3 font-inter-tight text-[14px] font-medium leading-[1.5] text-[#9fe870] transition-opacity hover:opacity-90 sm:h-[48px] sm:w-[132px] sm:py-[16px] sm:pl-[16px] sm:pr-[8px] sm:text-[16px]"
               data-node-id="0:853"
             >
               {status === "subscribed"
@@ -95,7 +95,7 @@ export function Footer() {
       {/* Middle Display Tagline + Social Icons */}
       <div className="mx-auto my-10 flex w-full max-w-[1280px] flex-col items-start justify-between gap-8 lg:my-0 lg:flex-row lg:items-end lg:pb-[36px]">
         <p
-          className="max-w-[599px] font-serif-display text-[48px] leading-[0.9] text-[#113f19] sm:text-[64px] lg:mt-[-74px] lg:text-[80px]"
+          className="max-w-[599px] font-serif-display text-[40px] leading-[0.9] text-[#113f19] min-[380px]:text-[48px] sm:text-[64px] lg:mt-[-74px] lg:text-[80px]"
           data-node-id="0:861"
         >
           {footerData.displayQuote}

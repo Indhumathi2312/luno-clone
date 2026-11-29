@@ -9,23 +9,27 @@ export function CostComparisonSection() {
       data-node-id="0:431"
     >
       {/* Left Half: 1.8% Metric & Latest Transactions Card */}
-      <div className="relative h-[680px] w-full flex-1 overflow-hidden lg:h-full">
+      <div className="relative h-[640px] w-full overflow-hidden bg-[#152023] sm:h-[720px] lg:h-full lg:flex-1">
         <Image
           src={comparisonData.metric.panelBgSrc}
-          alt=""
+          alt="Modern financial architecture interior"
           fill
           unoptimized
           className="object-cover"
           data-node-id="0:457"
         />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#152023]/40 via-[#152023]/15 to-[#152023]/35"
+        />
 
         {/* 1.8% Metric Callout */}
         <div
-          className="absolute left-[24px] top-[40px] flex w-[236px] flex-col items-start gap-[12px] sm:left-[56px] sm:top-[63px]"
+          className="absolute left-[24px] top-[32px] flex w-[236px] flex-col items-start gap-[12px] sm:left-[56px] sm:top-[63px]"
           data-node-id="0:458"
         >
           <p
-            className="w-full font-serif-display text-[120px] leading-[0.92] tracking-[-3px] text-[#9fe870] sm:text-[150px]"
+            className="w-full font-serif-display text-[96px] leading-[0.92] tracking-[-2px] text-[#9fe870] sm:text-[150px] sm:tracking-[-3px]"
             data-node-id="0:459"
           >
             {comparisonData.metric.value}
@@ -40,10 +44,10 @@ export function CostComparisonSection() {
 
         {/* Latest Transactions Floating Card */}
         <div
-          className="absolute bottom-[40px] left-[24px] w-[calc(100%-48px)] max-w-[384px] bg-white p-[16px] sm:bottom-auto sm:left-[56px] sm:top-[572px]"
+          className="absolute bottom-[32px] left-[20px] w-[calc(100%-40px)] max-w-[384px] bg-white p-3.5 sm:bottom-[48px] sm:left-[56px] sm:p-[16px] lg:bottom-auto lg:top-[572px]"
           data-node-id="0:461"
         >
-          <div className="flex w-full flex-col gap-[24px]">
+          <div className="flex w-full flex-col gap-[20px] sm:gap-[24px]">
             <h3
               className="font-inter-tight text-[18px] font-semibold leading-[26px] text-[#0a0a0a]"
               data-node-id="0:463"
@@ -51,11 +55,11 @@ export function CostComparisonSection() {
               {comparisonData.transactionsTitle}
             </h3>
 
-            <div className="flex w-full flex-col gap-[24px]" data-node-id="0:465">
+            <div className="flex w-full flex-col gap-[18px] sm:gap-[24px]" data-node-id="0:465">
               {comparisonData.transactions.map((tx) => (
                 <div
                   key={tx.id}
-                  className="flex w-full items-center gap-[12px]"
+                  className="flex w-full items-center gap-[10px] sm:gap-[12px]"
                 >
                   <div
                     className={`flex shrink-0 items-center justify-center rounded-[12px] bg-[#f5f5f5] ${tx.iconWrapperClass}`}
@@ -73,24 +77,24 @@ export function CostComparisonSection() {
                     />
                   </div>
 
-                  <div className="flex min-w-0 flex-1 flex-col items-start justify-center gap-[2px] whitespace-nowrap">
-                    <p className="font-inter-tight text-[16px] font-semibold leading-[24px] text-[#0a0a0a]">
+                  <div className="flex min-w-0 flex-1 flex-col items-start justify-center gap-[2px]">
+                    <p className="w-full truncate font-inter-tight text-[15px] font-semibold leading-[22px] text-[#0a0a0a] sm:text-[16px] sm:leading-[24px]">
                       {tx.merchant}
                     </p>
-                    <div className="flex items-start gap-[4px] text-[12px] text-[#525252]">
+                    <div className="flex flex-wrap items-start gap-[4px] text-[11px] text-[#525252] sm:flex-nowrap sm:text-[12px]">
                       <span className="font-inter-tight leading-[18px] whitespace-pre">
                         {tx.cadence}
                       </span>
                       <span className="font-jakarta font-bold leading-[18px]">
                         ·
                       </span>
-                      <span className="font-inter-tight leading-[18px]">
+                      <span className="font-inter-tight leading-[18px] whitespace-nowrap">
                         {tx.nextDate}
                       </span>
                     </div>
                   </div>
 
-                  <p className="shrink-0 text-center font-inter-tight text-[14px] font-medium leading-[22px] text-[#0a0a0a] whitespace-nowrap">
+                  <p className="shrink-0 text-right font-inter-tight text-[13px] font-medium leading-[22px] text-[#0a0a0a] whitespace-nowrap sm:text-center sm:text-[14px]">
                     {tx.amount}
                   </p>
                 </div>
@@ -102,10 +106,10 @@ export function CostComparisonSection() {
 
       {/* Right Half: Ascending Financial Cost Stair Chart */}
       <div
-        className="relative flex w-full flex-1 flex-col items-center justify-center bg-[#f5ffee] px-6 pb-[80px] pt-[48px] lg:h-full lg:px-[100px] lg:pt-[24px]"
+        className="relative flex w-full flex-col items-center justify-center bg-[#f5ffee] px-6 pb-[64px] pt-[48px] lg:h-full lg:flex-1 lg:px-[100px] lg:pb-[80px] lg:pt-[24px]"
         data-node-id="0:432"
       >
-        <div className="relative flex w-full max-w-[520px] flex-col items-center gap-[60px] lg:gap-[80px]">
+        <div className="relative flex w-full max-w-[520px] flex-col items-center gap-[48px] sm:gap-[60px] lg:gap-[80px]">
           <h2
             className="w-full max-w-[437px] text-center font-serif-display text-[36px] leading-[0.92] text-black sm:text-[45px]"
             data-node-id="0:433"
@@ -117,9 +121,9 @@ export function CostComparisonSection() {
             className="flex w-full max-w-[440px] flex-col items-center gap-[24px]"
             data-node-id="0:434"
           >
-            <div className="w-full overflow-x-auto sm:overflow-visible">
+            <div className="relative mt-[28px] flex h-[315px] w-full justify-center overflow-visible min-[375px]:h-[380px] min-[440px]:h-[435px] sm:mt-0 sm:h-[510.758px]">
               <div
-                className="relative mx-auto h-[510.758px] w-[440px]"
+                className="relative h-[510.758px] w-[440px] shrink-0 origin-top scale-[0.60] min-[375px]:scale-[0.72] min-[440px]:scale-[0.84] sm:scale-100"
                 data-node-id="0:435"
               >
                 {comparisonData.chart.bars.map((bar) => (

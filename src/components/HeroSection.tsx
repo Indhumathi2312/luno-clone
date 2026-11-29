@@ -11,13 +11,13 @@ export function HeroSection() {
     >
       {/* Left Narrative Column */}
       <div
-        className="flex w-full flex-1 flex-col items-center justify-center gap-[32px] px-4 py-12 lg:px-0 lg:py-0"
+        className="flex w-full flex-col items-center justify-center gap-[32px] px-4 py-12 lg:flex-1 lg:px-0 lg:py-0"
         data-node-id="0:369"
       >
         <div className="flex w-full flex-col items-center gap-[24px]">
           <div className="flex w-full flex-col items-center gap-[12px]">
             <h1
-              className="max-w-[702px] text-center font-serif-display text-[64px] leading-[0.92] tracking-[-1.6px] text-[#c1ea8a] sm:text-[92px] xl:text-[120px] xl:tracking-[-2.4px]"
+              className="max-w-[702px] text-center font-serif-display text-[48px] leading-[0.92] tracking-[-1.2px] text-[#c1ea8a] min-[380px]:text-[58px] min-[380px]:tracking-[-1.6px] sm:text-[92px] xl:text-[120px] xl:tracking-[-2.4px]"
               data-node-id="0:372"
             >
               {heroData.headline}
@@ -88,11 +88,11 @@ export function HeroSection() {
 
       {/* Right Visual Showcase Column */}
       <div
-        className="relative h-[620px] w-full flex-1 overflow-hidden bg-[#9fe870] sm:h-[760px] lg:h-full"
+        className="relative h-[385px] w-full overflow-hidden bg-[#9fe870] min-[375px]:h-[445px] min-[430px]:h-[530px] sm:h-[740px] lg:h-full lg:flex-1"
         data-node-id="0:386"
       >
         {/* Fixed 702x876 coordinate stage centered inside the green panel */}
-        <div className="absolute left-1/2 top-0 h-[876px] w-[702px] -translate-x-1/2 origin-top scale-[0.72] sm:scale-[0.88] lg:scale-100">
+        <div className="absolute left-1/2 top-0 h-[876px] w-[702px] -translate-x-1/2 origin-top scale-[0.42] min-[375px]:scale-[0.49] min-[430px]:scale-[0.58] sm:scale-[0.83] lg:scale-100">
           {/* iPhone 14 Pro Device Mockup */}
           <div
             className="absolute left-[calc(50%+0.3px)] top-[76px] h-[831px] w-[402.596px] -translate-x-1/2"
@@ -119,7 +119,15 @@ export function HeroSection() {
                   className="object-contain"
                 />
               </div>
-              <div className="absolute left-[20.13px] top-[15.58px] h-[799.294px] w-[363.865px] overflow-hidden rounded-bl-[44.978px] rounded-br-[44.978px] rounded-tl-[48.665px] rounded-tr-[48.665px] bg-[rgba(0,0,0,0.2)]" />
+              <div className="absolute left-[20.13px] top-[15.58px] h-[799.294px] w-[363.865px] overflow-hidden rounded-bl-[44.978px] rounded-br-[44.978px] rounded-tl-[48.665px] rounded-tr-[48.665px] bg-[#0d1618]">
+                <Image
+                  src={heroData.phoneAssets.phoneScreenSrc}
+                  alt="Luno mobile banking dashboard"
+                  fill
+                  unoptimized
+                  className="object-cover object-top"
+                />
+              </div>
             </div>
 
             {/* Antennas */}

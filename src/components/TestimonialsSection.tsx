@@ -44,7 +44,7 @@ export function TestimonialsSection() {
     >
       {/* Headline */}
       <h2
-        className="max-w-[1255px] text-center font-serif-display text-[56px] leading-[0.92] text-[#9fe870] sm:text-[88px] xl:text-[120px]"
+        className="max-w-[1255px] text-center font-serif-display text-[44px] leading-[0.92] text-[#9fe870] min-[380px]:text-[56px] sm:text-[88px] xl:text-[120px]"
         data-node-id="0:502"
       >
         <span className="block">{testimonialsData.headingLine1}</span>
@@ -57,10 +57,17 @@ export function TestimonialsSection() {
         data-node-id="0:503"
       >
         <div
-          aria-hidden="true"
-          className="absolute left-1/2 top-[21px] h-[318px] w-[92%] max-w-[1150px] -translate-x-1/2 rounded-[1000px] bg-[rgba(0,0,0,0.2)] sm:h-[505px]"
+          className="absolute left-1/2 top-[21px] h-[318px] w-[92%] max-w-[1150px] -translate-x-1/2 overflow-hidden rounded-[1000px] bg-[#7ec057] sm:h-[505px]"
           data-node-id="0:504"
-        />
+        >
+          <Image
+            src={testimonialsData.transferShowcase.worldMapSrc}
+            alt="Global payment network world map"
+            fill
+            unoptimized
+            className="object-cover object-center"
+          />
+        </div>
 
         <div
           className="absolute left-1/2 top-1/2 flex w-[calc(100%-32px)] max-w-[419px] -translate-x-1/2 -translate-y-1/2 items-center justify-between rounded-[1000px] bg-white py-[6px] pl-[6px] pr-[16px] sm:top-[243px] sm:translate-y-0"
@@ -73,14 +80,14 @@ export function TestimonialsSection() {
               width={65}
               height={65}
               unoptimized
-              className="size-[48px] shrink-0 rounded-full sm:size-[65px]"
+              className="size-[40px] shrink-0 rounded-full min-[380px]:size-[48px] sm:size-[65px]"
             />
-            <span className="font-inter-tight text-[22px] font-semibold leading-[1.4] text-[#0a0a0a] sm:text-[28px]">
+            <span className="font-inter-tight text-[18px] font-semibold leading-[1.4] text-[#0a0a0a] min-[380px]:text-[22px] sm:text-[28px]">
               {testimonialsData.transferShowcase.statusLabel}
             </span>
           </div>
 
-          <span className="font-inter-tight text-[20px] font-semibold leading-[1.4] text-[#0a0a0a] whitespace-nowrap sm:text-[28px]">
+          <span className="font-inter-tight text-[16px] font-semibold leading-[1.4] text-[#0a0a0a] whitespace-nowrap min-[380px]:text-[20px] sm:text-[28px]">
             {testimonialsData.transferShowcase.amount}
           </span>
         </div>
@@ -92,7 +99,7 @@ export function TestimonialsSection() {
         data-node-id="0:510"
       >
         {/* Desktop Carousel Track (exact 910px card geometry) */}
-        <div className="relative hidden h-[333px] w-full md:block">
+        <div className="relative hidden h-[333px] w-full lg:block">
           <div
             className="absolute left-1/2 top-0 flex h-[333px] items-start gap-[30.115px] transition-transform duration-500 ease-out"
             style={{
@@ -108,12 +115,20 @@ export function TestimonialsSection() {
               >
                 {/* Left Portrait Frame */}
                 <div
-                  className="h-full shrink-0"
+                  className="relative h-full shrink-0 overflow-hidden"
                   style={{
                     width: `${item.portraitWidthPx}px`,
                     background: item.portraitBackground,
                   }}
-                />
+                >
+                  <Image
+                    src={item.portraitSrc}
+                    alt={item.portraitAlt}
+                    fill
+                    unoptimized
+                    className="object-cover object-top"
+                  />
+                </div>
 
                 {/* Right Quote Card */}
                 <div className="relative flex h-full w-[665.032px] shrink-0 flex-col items-start justify-between overflow-hidden rounded-[20.076px] bg-white p-[30.115px]">
@@ -160,16 +175,24 @@ export function TestimonialsSection() {
           </div>
         </div>
 
-        {/* Mobile / Small Tablet Single Card View */}
-        <div className="w-full max-w-[560px] md:hidden">
+        {/* Mobile / Tablet Single Card View */}
+        <div className="w-full max-w-[680px] lg:hidden">
           {(() => {
             const item = testimonialsData.testimonials[activeIndex];
             return (
-              <article className="flex flex-col overflow-hidden rounded-[20px] bg-white">
+              <article className="flex flex-col overflow-hidden rounded-[20px] bg-white sm:flex-row">
                 <div
-                  className="h-[180px] w-full"
+                  className="relative h-[240px] w-full shrink-0 overflow-hidden sm:h-auto sm:w-[220px]"
                   style={{ background: item.portraitBackground }}
-                />
+                >
+                  <Image
+                    src={item.portraitSrc}
+                    alt={item.portraitAlt}
+                    fill
+                    unoptimized
+                    className="object-cover object-top"
+                  />
+                </div>
                 <div className="relative flex flex-col gap-8 p-6">
                   <div
                     aria-hidden="true"
